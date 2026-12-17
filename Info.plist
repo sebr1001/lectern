@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>Lectern</string>
+	<key>CFBundleDisplayName</key>
+	<string>Lectern</string>
+	<!-- Kennung aus der Zeit, als die App Teleprompter hieß: So bleiben Kamera-, Mikrofon- und Spracherkennungsfreigaben und Einstellungen erhalten. -->
+	<key>CFBundleIdentifier</key>
+	<string>local.teleprompter</string>
+	<key>CFBundleExecutable</key>
+	<string>Lectern</string>
+	<key>CFBundleIconFile</key>
+	<string>Lectern</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>de</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.video</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Lectern nimmt das Video mit der Kamera auf.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Lectern nimmt den Ton auf und hört mit, um im Skript weiterzugehen.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Die Spracherkennung merkt, wann eine Zeile gesagt wurde, und blättert dann weiter.</string>
+</dict>
+</plist>

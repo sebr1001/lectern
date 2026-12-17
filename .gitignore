@@ -1,0 +1,12 @@
+# Build output
+.build/
+build/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+DerivedData/
+
+# macOS
+.DS_Store
+
+# Design drafts, not needed to build the app
+Entwürfe */
